@@ -1,0 +1,14 @@
+cat << 'EOF' > .dockerignore
+djangoenv/
+venv/
+env/
+**/__pycache__/
+*.py[cod]
+**/node_modules/
+*.sqlite3
+*.db
+*.log
+.git/
+Dockerfile
+.dockerignore
+EOF
